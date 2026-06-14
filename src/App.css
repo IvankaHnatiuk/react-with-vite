@@ -1,0 +1,18 @@
+.title {
+  color: rgb(97, 32, 99);
+  font-size: 28px;
+}
+
+.label {
+  font-size: 18px;
+  color:rgb(97, 32, 99);
+  display: block;
+  margin-top: 20px;
+}
+
+.input {
+  font-size: 20px;
+  padding: 10px;
+  width: 250px;
+  margin-top: 10px;
+}
