@@ -1,0 +1,23 @@
+#custom_nav{
+    position: fixed;
+    top: 0;
+    height: 70px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: whitesmoke;
+    border-bottom: 1px solid black;
+    list-style: none;
+}
+.navLink{
+    text-decoration: none;
+    color: inherit;
+    font-size: large;
+}
+#custom_header{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
